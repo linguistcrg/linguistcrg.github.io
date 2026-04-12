@@ -1,13 +1,12 @@
 ---
 layout: page
 title: Hi, I'm Cristina!
-subtitle: AI Engineer at Rabobank
+subtitle: Data Solutions Lead at Amazon
 ---
 
-<p>I’m an AI Engineer at <a href="https://www.rabobank.nl/">Rabobank</a>, with an interest in the intersection of AI and Linguistics. I earned a Research MA in Computational Linguistics at <a href="https://www.uu.nl/en">Utrecht University</a> in 2024.</p>
+<p>I’m a Data Solutions Lead at <a href="https://amazon.jobs/content/en-gb/teams/agi">Amazon</a>. I hold a Research Master’s degree in Computational Linguistics from <a href="https://www.uu.nl/en">Utrecht University</a> and a Master's degree in Intercultural Communication from the <a href="https://umbc.edu">University of Maryland, Baltimore County</a>.</p>
 
-<p>In the past, I was an AI & Data Science Intern at 
-<a href="https://www.tno.nl/en/about-tno/organisation/units/information-communication-technology/data-science/">TNO</a> and Data Engineering Research Assistant for the <a href="https://cdh.uu.nl">Centre for Digital Humanities</a> at Utrecht University. I have also worked as Data Analysis Research Assistant for <a href="https://www.clariah.nl">CLARIAH</a> and the <a href="https://sites.bu.edu/pamlab/">PAMLab</a> at Boston University, during my stay as a <a href="https://fulbrightscholars.org">Fulbright scholar</a>. My main areas of interest are: Natural Language Processing, Generative AI, Conversational AI and Machine Learning.</p>
+<p>Before joining Amazon, I worked as an AI Engineer at <a href="https://www.rabobank.nl/">Rabobank</a> and held research and applied roles at <a href="https://www.tno.nl/en/about-tno/organisation/units/information-communication-technology/data-science/">TNO</a>, Utrecht University's <a href="https://cdh.uu.nl">CDH</a>, <a href="https://www.clariah.nl">CLARIAH</a>, and Boston University’s <a href="https://sites.bu.edu/pamlab/">PAMLab</a>, during my stay as a <a href="https://fulbrightscholars.org">Fulbright scholar</a>. My main areas of interest are: Natural Language Processing, Generative AI, Conversational AI and Machine Learning.</p>
 
 <p>When I’m not working, I like to read, travel, play videogames or boardgames, and do Pilates.</p>
 
@@ -16,6 +15,9 @@ subtitle: AI Engineer at Rabobank
 <b>Updates:</b>
 
 <ul style="height: 300px; overflow: auto">
+	<li><i>April 2026:</i> I started a new position as Data Solutions Lead at <a href="https://amazon.jobs/content/en-gb/teams/agi">Amazon</a> (The Hague, Netherlands).
+	</li><br>
+
 	<li><i>June 2025:</i> I attended the <a href="https://resources.github.com/github-summerfest-2025/">GitHub Summerfest 2025</a> (Online).
 	</li><br>
 

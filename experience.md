@@ -9,10 +9,17 @@ Here is a list of my relevant work experience and projects. You can also see my 
 
 ## Work Experience
 
+### Data Solutions Lead
+**Amazon**
+*The Hague, Netherlands*
+*Apr. 2026 – Present*  
+
+
+
 ### AI Engineer
 **Rabobank**  
 *Utrecht, Netherlands*  
-*Oct. 2024 – Present*  
+*Oct. 2024 – Mar. 2026*  
 - Transitioning Rabobank’s customer support chatbot from rule-based system to GenAI architecture using LLMs.
 - Integrating fallback mechanisms and Retrieval-Augmented Generation (RAG) to customer service LLM to ensure
 factual accuracy and mitigate hallucinations.
