@@ -9,22 +9,34 @@ Here is a list of my relevant work experience and projects. You can also see my 
 
 ## Work Experience
 
-### Data Solutions Lead
-**Amazon**
+### Technical Account Manager
+**Amazon AGI-DS**
 *The Hague, Netherlands*
 *Apr. 2026 – Present*  
-
+- Owning end-to-end technical customer relationships for multimodal data projects supporting AI model training and
+evaluation for Alexa, Nova, Prime Video, and Amazon’s e-commerce platform: from initial requirements gathering
+to final delivery.
+- Translating customer requirements into data strategies, defining dataset volumes, quality standards, annotation
+methodologies, and delivery plans aligned with model objectives.
+- Designing annotation workflows, tools, trainings, and guidelines to standardize data collection and labeling across
+audio, text, and image datasets.
+- Leading cross-functional execution by coordinating quality, operations, capacity planning, training, and other
+partner teams to ensure delivery against project requirements and timelines.
+- Managing customer communication and project performance, reporting on delivery progress, data quality metrics,
+and risks while driving corrective actions to meet customer expectations.
+- **Achieved:** Successfully delivered over 10k data points with quality above 96%. Maintained average customer
+satisfaction score above 90% in exit surveys.
 
 
 ### AI Engineer
 **Rabobank**  
 *Utrecht, Netherlands*  
 *Oct. 2024 – Mar. 2026*  
-- Transitioning Rabobank’s customer support chatbot from rule-based system to GenAI architecture using LLMs.
-- Integrating fallback mechanisms and Retrieval-Augmented Generation (RAG) to customer service LLM to ensure
+- Transitioned Rabobank’s customer support chatbot from rule-based system to GenAI architecture using LLMs.
+- Integrated fallback mechanisms and Retrieval-Augmented Generation (RAG) to customer service LLM to ensure
 factual accuracy and mitigate hallucinations.
-- Performing evaluations for accuracy, safety, and compliance in the banking context using internal datasets.
-- Improving critical production models through CI/CD methodology to avoid downtime.
+- Performed evaluations for accuracy, safety, and compliance in the banking context using internal datasets.
+- Improved critical production models through CI/CD methodology to avoid downtime.
 - **Achieved:** Transitioned customer service chatbot to near 100% GenAI answers. 80% of GenAI answers achieved a perfect score according to human evaluators, and 0% harmful answers were generated.
 
 

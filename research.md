@@ -8,6 +8,11 @@ Here is a list of my publications and presentations. You can also see my <a href
 
 ## **Publications**
 
+- **When Good is not that Good: Exploring Scalar Implicatures in the Context of Face-Threatening Acts.**  
+    **Reguera-Gómez, C.** (2026).
+    *In A. Rahal (Ed.), Research in linguistics (pp. 471–476). Springer.*  
+    <span style="padding-left: 2em;">[Paper](https://doi.org/10.1007/978-3-662-72541-2_25)</span>
+
 - **Empathy vs Neutrality: Designing and Evaluating a Natural Chatbot for the Healthcare Domain.**  
     **Reguera-Gómez, C.**, de Boer, M.H.T. & Paperno, D. (2025).
     *Proceedings of the Joint 25th Nordic Conference on Computational Linguistics and 11th Baltic Conference on Human Language Technologies (NoDaLiDa/Baltic-HLT 2025).*  
