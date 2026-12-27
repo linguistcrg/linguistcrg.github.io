@@ -10,8 +10,8 @@ Here is a list of my relevant work experience and projects. You can also see my 
 ## Work Experience
 
 ### Technical Account Manager
-**Amazon AGI-DS**
-*The Hague, Netherlands*
+**Amazon AGI-DS**  
+*The Hague, Netherlands*  
 *Apr. 2026 – Present*  
 - Owning end-to-end technical customer relationships for multimodal data projects supporting AI model training and
 evaluation for Alexa, Nova, Prime Video, and Amazon’s e-commerce platform: from initial requirements gathering
