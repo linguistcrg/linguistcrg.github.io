@@ -17,13 +17,13 @@ Here is a list of my relevant work experience and projects. You can also see my 
 evaluation for Alexa, Nova, Prime Video, and Amazon’s e-commerce platform: from initial requirements gathering
 to final delivery.
 - Translating customer requirements into data strategies, defining dataset volumes, quality standards, annotation
-methodologies, and delivery plans aligned with model objectives.
-- Designing annotation workflows, tools, trainings, and guidelines to standardize data collection and labeling across
-audio, text, and image datasets.
+methodologies, budget estimates, and delivery plans aligned with model objectives.
+- Designing annotation workflows, tools, and guidelines for data projects, supporting audio, text, and image
+annotation across multiple languages and regions.
 - Leading cross-functional execution by coordinating quality, operations, capacity planning, training, and other
 partner teams to ensure delivery against project requirements and timelines.
 - Managing customer communication and project performance, reporting on delivery progress, data quality metrics,
-and risks while driving corrective actions to meet customer expectations.
+budget utilization, and risks while driving corrective actions to meet customer expectations.
 - **Achieved:** Successfully delivered over 10k data points with quality above 96%. Maintained average customer
 satisfaction score above 90% in exit surveys.
 
